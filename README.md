@@ -17,7 +17,7 @@ Projeto em **C# Console** que implementa uma agenda de contatos com operações 
 ## ▶️ Como executar
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/AgendaContatos.git
+   git clone https://github.com/GustavoMedeiros/agendaContatos
 
 2. Entre na pasta do projeto:
     cd AgendaContatos
